@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SessionAuthentication")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d7172db21d05ba0776d8400a55d8832bd3c55f45")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0d0456c22fa3babcd7f8262e622d73ece931a01d")]
 [assembly: System.Reflection.AssemblyProductAttribute("SessionAuthentication")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SessionAuthentication")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

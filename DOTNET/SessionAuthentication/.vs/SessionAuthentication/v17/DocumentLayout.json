@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "Z:\\Desktop\\2509C2\\DOTNET\\SessionAuthentication\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{BCFD68B8-B7C6-4B46-BF38-878A438E1AE1}|SessionAuthentication\\SessionAuthentication.csproj|z:\\desktop\\2509c2\\dotnet\\sessionauthentication\\sessionauthentication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCFD68B8-B7C6-4B46-BF38-878A438E1AE1}|SessionAuthentication\\SessionAuthentication.csproj|solutionrelative:sessionauthentication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{BCFD68B8-B7C6-4B46-BF38-878A438E1AE1}|SessionAuthentication\\SessionAuthentication.csproj|z:\\desktop\\2509c2\\dotnet\\sessionauthentication\\sessionauthentication\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{BCFD68B8-B7C6-4B46-BF38-878A438E1AE1}|SessionAuthentication\\SessionAuthentication.csproj|solutionrelative:sessionauthentication\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -13,10 +17,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{BCFD68B8-B7C6-4B46-BF38-878A438E1AE1}|SessionAuthentication\\SessionAuthentication.csproj|z:\\desktop\\2509c2\\dotnet\\sessionauthentication\\sessionauthentication\\controllers\\clientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{BCFD68B8-B7C6-4B46-BF38-878A438E1AE1}|SessionAuthentication\\SessionAuthentication.csproj|solutionrelative:sessionauthentication\\controllers\\clientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BCFD68B8-B7C6-4B46-BF38-878A438E1AE1}|SessionAuthentication\\SessionAuthentication.csproj|z:\\desktop\\2509c2\\dotnet\\sessionauthentication\\sessionauthentication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BCFD68B8-B7C6-4B46-BF38-878A438E1AE1}|SessionAuthentication\\SessionAuthentication.csproj|solutionrelative:sessionauthentication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{BCFD68B8-B7C6-4B46-BF38-878A438E1AE1}|SessionAuthentication\\SessionAuthentication.csproj|z:\\desktop\\2509c2\\dotnet\\sessionauthentication\\sessionauthentication\\views\\admin\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -42,7 +42,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 8,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Bookmark",
@@ -50,13 +50,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 0,
               "Title": "Program.cs",
               "DocumentMoniker": "Z:\\Desktop\\2509C2\\DOTNET\\SessionAuthentication\\SessionAuthentication\\Program.cs",
               "RelativeDocumentMoniker": "SessionAuthentication\\Program.cs",
-              "ToolTip": "Z:\\Desktop\\2509C2\\DOTNET\\SessionAuthentication\\SessionAuthentication\\Program.cs",
-              "RelativeToolTip": "SessionAuthentication\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAADAAAAAAAAAA==",
+              "ToolTip": "Z:\\Desktop\\2509C2\\DOTNET\\SessionAuthentication\\SessionAuthentication\\Program.cs*",
+              "RelativeToolTip": "SessionAuthentication\\Program.cs*",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-14T07:18:01.138Z",
               "EditorCaption": ""
@@ -71,8 +71,7 @@
               "RelativeToolTip": "SessionAuthentication\\Views\\Admin\\Login.cshtml",
               "ViewState": "AgIAAA0AAAAAAAAAAAAAABoAAABuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-14T07:07:09.741Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-14T07:07:09.741Z"
             },
             {
               "$type": "Document",
@@ -84,8 +83,7 @@
               "RelativeToolTip": "SessionAuthentication\\Views\\Client\\Index.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-14T06:55:58.198Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-14T06:55:58.198Z"
             },
             {
               "$type": "Document",
@@ -97,8 +95,7 @@
               "RelativeToolTip": "SessionAuthentication\\Views\\Admin\\Index.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-14T06:55:31.974Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-14T06:55:31.974Z"
             },
             {
               "$type": "Document",
@@ -110,12 +107,11 @@
               "RelativeToolTip": "SessionAuthentication\\Views\\Home\\Index.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-14T06:54:57.575Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-14T06:54:57.575Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "HomeController.cs",
               "DocumentMoniker": "Z:\\Desktop\\2509C2\\DOTNET\\SessionAuthentication\\SessionAuthentication\\Controllers\\HomeController.cs",
               "RelativeDocumentMoniker": "SessionAuthentication\\Controllers\\HomeController.cs",
@@ -123,12 +119,11 @@
               "RelativeToolTip": "SessionAuthentication\\Controllers\\HomeController.cs",
               "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAA+AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-14T06:54:53.689Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-14T06:54:53.689Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "ClientController.cs",
               "DocumentMoniker": "Z:\\Desktop\\2509C2\\DOTNET\\SessionAuthentication\\SessionAuthentication\\Controllers\\ClientController.cs",
               "RelativeDocumentMoniker": "SessionAuthentication\\Controllers\\ClientController.cs",
@@ -136,12 +131,11 @@
               "RelativeToolTip": "SessionAuthentication\\Controllers\\ClientController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-14T06:37:27.976Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-14T06:37:27.976Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "AdminController.cs",
               "DocumentMoniker": "Z:\\Desktop\\2509C2\\DOTNET\\SessionAuthentication\\SessionAuthentication\\Controllers\\AdminController.cs",
               "RelativeDocumentMoniker": "SessionAuthentication\\Controllers\\AdminController.cs",
