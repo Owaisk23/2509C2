@@ -5,6 +5,21 @@
     {
       "AbsoluteMoniker": "D:0:0:{424B8193-4E50-4173-9835-34985116E23C}|CRUD\\CRUD.csproj|z:\\desktop\\2509c2\\dotnet\\crud\\crud\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{424B8193-4E50-4173-9835-34985116E23C}|CRUD\\CRUD.csproj|solutionrelative:crud\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{424B8193-4E50-4173-9835-34985116E23C}|CRUD\\CRUD.csproj|z:\\desktop\\2509c2\\dotnet\\crud\\crud\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{424B8193-4E50-4173-9835-34985116E23C}|CRUD\\CRUD.csproj|solutionrelative:crud\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{424B8193-4E50-4173-9835-34985116E23C}|CRUD\\CRUD.csproj|z:\\desktop\\2509c2\\dotnet\\crud\\crud\\views\\home\\addproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{424B8193-4E50-4173-9835-34985116E23C}|CRUD\\CRUD.csproj|solutionrelative:crud\\views\\home\\addproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{424B8193-4E50-4173-9835-34985116E23C}|CRUD\\CRUD.csproj|z:\\desktop\\2509c2\\dotnet\\crud\\crud\\views\\home\\editproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{424B8193-4E50-4173-9835-34985116E23C}|CRUD\\CRUD.csproj|solutionrelative:crud\\views\\home\\editproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/./clothe/sa/SqlTable/dbo.clothe.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,11 +29,64 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EditProduct.cshtml",
+              "DocumentMoniker": "Z:\\Desktop\\2509C2\\DOTNET\\CRUD\\CRUD\\Views\\Home\\EditProduct.cshtml",
+              "RelativeDocumentMoniker": "CRUD\\Views\\Home\\EditProduct.cshtml",
+              "ToolTip": "Z:\\Desktop\\2509C2\\DOTNET\\CRUD\\CRUD\\Views\\Home\\EditProduct.cshtml",
+              "RelativeToolTip": "CRUD\\Views\\Home\\EditProduct.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-05T07:36:47.338Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "dbo.clothe [Data]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/./clothe/sa/SqlTable/dbo.clothe.sql",
+              "ToolTip": "dbo.clothe [Data]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-12-05T06:59:12.468Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "Z:\\Desktop\\2509C2\\DOTNET\\CRUD\\CRUD\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "CRUD\\Views\\Home\\Index.cshtml",
+              "ToolTip": "Z:\\Desktop\\2509C2\\DOTNET\\CRUD\\CRUD\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "CRUD\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-05T06:57:53.349Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AddProduct.cshtml",
+              "DocumentMoniker": "Z:\\Desktop\\2509C2\\DOTNET\\CRUD\\CRUD\\Views\\Home\\AddProduct.cshtml",
+              "RelativeDocumentMoniker": "CRUD\\Views\\Home\\AddProduct.cshtml",
+              "ToolTip": "Z:\\Desktop\\2509C2\\DOTNET\\CRUD\\CRUD\\Views\\Home\\AddProduct.cshtml",
+              "RelativeToolTip": "CRUD\\Views\\Home\\AddProduct.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAA0AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-05T06:56:53.922Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -28,7 +96,7 @@
               "RelativeDocumentMoniker": "CRUD\\Controllers\\HomeController.cs",
               "ToolTip": "Z:\\Desktop\\2509C2\\DOTNET\\CRUD\\CRUD\\Controllers\\HomeController.cs",
               "RelativeToolTip": "CRUD\\Controllers\\HomeController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAABwAAAAAAAAAAAAUwC0AAAAmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-03T06:33:39.234Z",
               "EditorCaption": ""

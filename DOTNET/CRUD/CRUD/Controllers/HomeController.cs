@@ -18,6 +18,36 @@ namespace CRUD.Controllers
             return View(db.Clothes.ToList());
         }
 
+        [HttpGet]
+        public IActionResult AddProduct()
+        {
+            return View();
+        }
+        
+        [HttpPost]
+        public IActionResult AddProduct(Clothe clothe)
+        {
+            db.Clothes.Add(clothe);
+            db.SaveChanges();
+            return RedirectToAction("Index");
+        }
+
+        [HttpGet]
+        public IActionResult EditProduct(int id)
+        {
+            var product = db.Clothes.FirstOrDefault(x => x.Id == id);
+            //var product = db.Clothes.Find(id);
+            return View();
+        }
+
+        [HttpPut]
+        public IActionResult EditProduct(Clothe clothe)
+        {
+            db.Clothes.Update(clothe);
+            db.SaveChanges();
+            return RedirectToAction("Index");
+        }
+
         public IActionResult Privacy()
         {
             return View();
