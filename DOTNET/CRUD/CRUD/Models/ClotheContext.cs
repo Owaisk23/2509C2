@@ -15,6 +15,8 @@ public partial class ClotheContext : DbContext
     {
     }
 
+    public virtual DbSet<Category> Categories { get; set; }
+
     public virtual DbSet<Clothe> Clothes { get; set; }
 
     protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
@@ -23,19 +25,38 @@ public partial class ClotheContext : DbContext
 
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
+        modelBuilder.Entity<Category>(entity =>
+        {
+            entity.HasKey(e => e.CatId).HasName("PK__Category__17B6DD065D00A057");
+
+            entity.ToTable("Category");
+
+            entity.Property(e => e.CatId).HasColumnName("catId");
+            entity.Property(e => e.CatName)
+                .HasMaxLength(50)
+                .HasColumnName("catName");
+        });
+
         modelBuilder.Entity<Clothe>(entity =>
         {
-            entity.HasKey(e => e.Id).HasName("PK__clothe__3214EC07A0631D05");
+            entity.HasKey(e => e.Id).HasName("PK__tmp_ms_x__3214EC07F3412273");
 
             entity.ToTable("clothe");
 
             entity.Property(e => e.Brand)
                 .HasMaxLength(50)
                 .HasColumnName("brand");
+            entity.Property(e => e.CatId).HasColumnName("catId");
+            entity.Property(e => e.Image).HasColumnName("image");
             entity.Property(e => e.Name)
                 .HasMaxLength(50)
                 .HasColumnName("name");
             entity.Property(e => e.Price).HasColumnName("price");
+
+            entity.HasOne(d => d.Cat).WithMany(p => p.Clothes)
+                .HasForeignKey(d => d.CatId)
+                .OnDelete(DeleteBehavior.ClientSetNull)
+                .HasConstraintName("FK_clothe_ToTable");
         });
 
         OnModelCreatingPartial(modelBuilder);

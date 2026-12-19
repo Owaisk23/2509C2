@@ -5,6 +5,14 @@
       "PackagePath": "staticwebassets\\CRUD.bundle.scp.css"
     },
     {
+      "Id": "Z:\\Desktop\\2509C2\\DOTNET\\CRUD\\CRUD\\wwwroot\\Uploads\\260812120817cap.jpg",
+      "PackagePath": "staticwebassets\\Uploads\\260812120817cap.jpg"
+    },
+    {
+      "Id": "Z:\\Desktop\\2509C2\\DOTNET\\CRUD\\CRUD\\wwwroot\\Uploads\\261012121002pixel.jpg",
+      "PackagePath": "staticwebassets\\Uploads\\261012121002pixel.jpg"
+    },
+    {
       "Id": "Z:\\Desktop\\2509C2\\DOTNET\\CRUD\\CRUD\\wwwroot\\css\\site.css",
       "PackagePath": "staticwebassets\\css\\site.css"
     },

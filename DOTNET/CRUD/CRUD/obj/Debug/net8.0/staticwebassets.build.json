@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "eJ61SY3d2w9mj7Z+Q00BOseXUmGi7b/JuZOm38O6gL0=",
+  "Hash": "deyNry1XuJaplogZ0ORX6vslNUaFJI5hA/f2c5yLPZw=",
   "Source": "CRUD",
   "BasePath": "_content/CRUD",
   "Mode": "Default",
@@ -1193,6 +1193,44 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Identity": "Z:\\Desktop\\2509C2\\DOTNET\\CRUD\\CRUD\\wwwroot\\Uploads\\260812120817cap.jpg",
+      "SourceId": "CRUD",
+      "SourceType": "Discovered",
+      "ContentRoot": "Z:\\Desktop\\2509C2\\DOTNET\\CRUD\\CRUD\\wwwroot\\",
+      "BasePath": "_content/CRUD",
+      "RelativePath": "Uploads/260812120817cap.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Uploads\\260812120817cap.jpg"
+    },
+    {
+      "Identity": "Z:\\Desktop\\2509C2\\DOTNET\\CRUD\\CRUD\\wwwroot\\Uploads\\261012121002pixel.jpg",
+      "SourceId": "CRUD",
+      "SourceType": "Discovered",
+      "ContentRoot": "Z:\\Desktop\\2509C2\\DOTNET\\CRUD\\CRUD\\wwwroot\\",
+      "BasePath": "_content/CRUD",
+      "RelativePath": "Uploads/261012121002pixel.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Uploads\\261012121002pixel.jpg"
     }
   ]
 }

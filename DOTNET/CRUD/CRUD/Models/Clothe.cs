@@ -11,5 +11,11 @@ public partial class Clothe
 
     public string Brand { get; set; } = null!;
 
+    public string Image { get; set; } = null!;
+
     public int Price { get; set; }
+
+    public int CatId { get; set; }
+
+    public virtual Category Cat { get; set; } = null!;
 }
